@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 # 🔍 RAG Pipeline Explorer
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 📖 Overview
+## Overview
 
 RAG Pipeline Explorer implements and benchmarks **four advanced RAG strategies** over the [CRAG benchmark dataset](https://github.com/facebookresearch/CRAG) — a challenging, real-world QA corpus of noisy web search results spanning finance, sports, movies, music, and open-domain topics.
 
@@ -27,7 +27,7 @@ The project includes:
 
 ---
 
-## 🚀 Pipelines Implemented
+## Pipelines Implemented
 
 | Pipeline | Strategy | Key Idea |
 |---|---|---|
@@ -38,22 +38,7 @@ The project includes:
 
 ---
 
-## 📊 Evaluation Results
-
-Results on a **10-example** sample from the CRAG dev set:
-
-| Pipeline | Correct | Accuracy |
-|---|---|---|
-| **HyDE** | 2 / 10 | **20.0%** |
-| **CRAG** | 1 / 10 | 10.0% |
-| **RAG Fusion** | 1 / 10 | 10.0% |
-| **Graph RAG** | 1 / 10 | 10.0% |
-
-> **Note:** Results are on a very small sample (10 examples). Accuracy is expected to improve with the full dataset evaluation (`EVAL_LIMIT = None` in `run_evaluation.py`). The CRAG dataset contains many "real-time" and "fast-changing" questions that are inherently hard for static retrieval indexes.
-
----
-
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 .
@@ -98,7 +83,7 @@ Results on a **10-example** sample from the CRAG dev set:
 
 ---
 
-## ⚙️ Setup & Installation
+## Setup & Installation
 
 ### Prerequisites
 - Python **3.9+**
@@ -186,7 +171,7 @@ npm install
 
 ---
 
-## ▶️ Running the Project
+## Running the Project
 
 ### Option A: Interactive UI (Recommended)
 
@@ -266,7 +251,7 @@ The Flask backend exposes the following endpoints on `http://localhost:5000`:
 
 ---
 
-## 🧠 Pipeline Details
+## Pipeline Details
 
 ### RAG Fusion
 Uses the LLM to generate 4 alternative phrasings of the user query. Retrieves the top-K chunks for each variant, then merges all ranked lists using **Reciprocal Rank Fusion (RRF)** — a score-agnostic rank aggregation method. Generates the final answer from the top fused chunks.
@@ -282,7 +267,7 @@ Builds a lightweight entity–chunk bipartite graph at runtime (sampling 2000 ch
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -296,7 +281,7 @@ Builds a lightweight entity–chunk bipartite graph at runtime (sampling 2000 ch
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 See [`requirements.txt`](./requirements.txt). Key packages:
 
@@ -313,12 +298,5 @@ tqdm                    # Progress bars
 
 ---
 
-## 🤝 Contributing
-
-This is an academic project. If you are a student working on a similar assignment, please do your own implementation — do not copy this code.
-
----
-
-## 📄 License
-
-Academic use only. Dataset © Meta Research / CRAG authors. See [ASSIGNMENT.md](./ASSIGNMENT.md) for the original problem statement.
+.
+*Developed for Agentic AI (CS-4015), FAST-NUCES Islamabad — Project Rag in the Wild.*

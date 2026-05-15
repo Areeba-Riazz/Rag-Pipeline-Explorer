@@ -4,8 +4,9 @@ sentence-transformers       # Embedding model (all-MiniLM-L6-v2)
 faiss-cpu                   # Fast vector similarity search index
 numpy                       # Array operations
 
-# LLM provider (Gemini free tier)
+# LLM providers (Gemini free tier OR Groq free tier)
 google-genai                # Google Gemini API
+groq                        # Groq API (alternative free LLM)
 
 # Backend API
 flask                       # Web server
@@ -17,7 +18,6 @@ pyyaml                      # Load config.yaml
 
 # Graph RAG
 networkx                    # Graph construction & traversal
-spacy                       # NER for entity extraction
 
 # Utilities
 tqdm                        # Progress bars

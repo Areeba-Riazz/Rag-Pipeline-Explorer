@@ -10,11 +10,15 @@ dataset_path: "dataset/crag_task_1_and_2_dev_v4.jsonl"
 embedding_model: "all-MiniLM-L6-v2"
 
 # LLM for generation: Groq, Gemini, or other free provider only (no OpenAI).
-# Examples: Groq model name, or Gemini model name (e.g. gemini-1.5-flash).
-generation_model: "gemini-1.5-flash"
+# Examples: Groq model name, or Gemini model name (e.g. gemini-2.0-flash).
+generation_model: "gemini-2.0-flash"
 
 # Top-k chunks to retrieve from the global index per query
-top_k: 3
+top_k: 5
 
-# Optional: path to save/load the embedding index (so you don't rebuild every time)
-# index_path: "index/crag_index"
+# Path to save/load the embedding index (so you don't rebuild every time)
+index_path: "index/crag_index"
+
+# LLM provider to use: "gemini" or "groq"
+# If not set, auto-detected from which API key is present in .env
+llm_provider: "gemini"

@@ -1,0 +1,23 @@
+config/config.yaml
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Large data and indices
+dataset/
+index/
+
+# Logs and outputs
+eval_log.txt
+eval_output.txt
+test_output.txt
+evaluation_results.json
+*.docx
+*.pdf

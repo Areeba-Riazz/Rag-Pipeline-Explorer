@@ -1,0 +1,23 @@
+# RAG assignment dependencies
+# Core
+sentence-transformers       # Embedding model (all-MiniLM-L6-v2)
+faiss-cpu                   # Fast vector similarity search index
+numpy                       # Array operations
+
+# LLM provider (Gemini free tier)
+google-genai                # Google Gemini API
+
+# Backend API
+flask                       # Web server
+flask-cors                  # Allow frontend to call backend
+
+# Config & environment
+python-dotenv               # Load .env file
+pyyaml                      # Load config.yaml
+
+# Graph RAG
+networkx                    # Graph construction & traversal
+spacy                       # NER for entity extraction
+
+# Utilities
+tqdm                        # Progress bars
